@@ -5,13 +5,13 @@
 class Rtmx < Formula
   desc "Requirements Traceability Matrix toolkit (CLI + verification broker)"
   homepage "https://rtmx.ai"
-  version "2.1.3"
+  version "2.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.1.3/rtmx_2.1.3_darwin_amd64.tar.gz"
-      sha256 "aef2cc348dfbf5dde3042df7e2823da423bbdaaac10fbb8e94f7a4a653a71177"
+      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.2.0/rtmx_2.2.0_darwin_amd64.tar.gz"
+      sha256 "a0e5f5c05d207106da291e697d007993abc68e38b463b9d62f0b50d9709ad91c"
 
       define_method(:install) do
         bin.install "rtmx"
@@ -24,8 +24,8 @@ class Rtmx < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.1.3/rtmx_2.1.3_darwin_arm64.tar.gz"
-      sha256 "ab60f98e91661a51d6fd0a8c0909fd48a82e249c24ffc3a5c0fd2379a00bb2b2"
+      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.2.0/rtmx_2.2.0_darwin_arm64.tar.gz"
+      sha256 "5f07fadc007f0d4212acf3b263dcfbfe095b548558ba201cc4d5de8ef8455f35"
 
       define_method(:install) do
         bin.install "rtmx"
@@ -41,8 +41,8 @@ class Rtmx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.1.3/rtmx_2.1.3_linux_amd64.tar.gz"
-      sha256 "499115b9b5bcd03326cc98c0afb03862c01ff6ae775d8fa4baf8567b327c04e3"
+      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.2.0/rtmx_2.2.0_linux_amd64.tar.gz"
+      sha256 "c4a35ac9190a1793f52053f737fd9379872a5eb6761f77648a91060033c024cd"
       define_method(:install) do
         bin.install "rtmx"
         (libexec/"rtmx").mkpath
@@ -54,8 +54,8 @@ class Rtmx < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.1.3/rtmx_2.1.3_linux_arm64.tar.gz"
-      sha256 "38ed135063856ab76b9ec203b553a2e32f4e989f683e5ae542d9c80d5d84a3af"
+      url "https://github.com/rtmx-ai/rtmx/releases/download/v2.2.0/rtmx_2.2.0_linux_arm64.tar.gz"
+      sha256 "ab7a59af0f60e17c6c13b292340acee630f42d2aa642eb2a4c531a54dfc05c6e"
       define_method(:install) do
         bin.install "rtmx"
         (libexec/"rtmx").mkpath
